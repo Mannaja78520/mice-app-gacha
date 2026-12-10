@@ -2,3 +2,9 @@
 __pycache__/
 *.local.json
 *.pyc
+*.db
+*.sqlite*
+*.npy
+*.onnx
+*.bin
+*.env

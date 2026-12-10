@@ -1,0 +1,11 @@
+{
+  "repo": "Mannaja78520/final_proj_mice",
+  "ref": "e30aa307879790c9429033b096a694fb6383fc2a",
+  "paths": [
+    "main_python",
+    "shared",
+    "config",
+    "tools",
+    "apps"
+  ]
+}

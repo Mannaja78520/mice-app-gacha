@@ -83,13 +83,13 @@
   ".agents/skills/webapp-design/references/tokens.md": "631e4a3961a0b9f51f4bce40cbb7a643db0ebc09",
   ".github/workflows/auto-merge.yml": "19c92ab14661d82056f821d2cefb61b4db3ee714",
   ".github/workflows/qc.yml": "5d54ffddaddc75c3156cf74d66e3395f1ea7e281",
-  "AGENTS.md": "77fedf240be8437a6500266c8ce237aeff7939a6",
-  "AI_RULES.md": "5591616b9eba40abca1a271589455d053916d891",
-  "CLAUDE.md": "98d38cc0ef2a18fba90104a3d5c16be351ca74c0",
-  "GEMINI.md": "ba8a9a3f28c5a705c0b830dc75f932c494528a86",
-  "docs/ai_rules/packs/task_work.md": "78768db829a33d292787af4a4acfc8b0f16c54b0",
+  "AGENTS.md": "86b9bf676d0cd7cdcd0c33c06b06842ce1e8dc3e",
+  "AI_RULES.md": "d3ddd5643aeb6fc750e7a13c0ede838309224e44",
+  "CLAUDE.md": "334a3c047185b2a30d791d32b6d9589582c12e63",
+  "GEMINI.md": "732254f87dd5db926e306f177ff77dbc4c2cce95",
+  "docs/ai_rules/packs/task_work.md": "7db5c1745cecd9551d281d793402cb2ad88a5cc9",
   "qc/run_qc.py": "623014eb6963677ab807b30c28701fac78c2de95"
  },
- "from": "267b3d2d188d32501c2746ee869a96ded9f7c568",
+ "from": "7de574c10c141d7d34a6d35399a11150f838f241",
  "kept": []
 }

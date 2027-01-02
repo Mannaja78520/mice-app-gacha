@@ -87,9 +87,9 @@
   "AI_RULES.md": "4f65be8e24b1a3905c1d5871278820bc30ac371e",
   "CLAUDE.md": "3217b77b17a61a6a176071e89f044e1b88c8e5e0",
   "GEMINI.md": "bb43dc378705d24190c781a59f01c4134acbbd77",
-  "docs/ai_rules/packs/task_work.md": "3e6da454d43bf3a6ad80d2750d03b2fc217543ca",
+  "docs/ai_rules/packs/task_work.md": "26b087e376c01b80a54f43baae6aafb54bc66222",
   "qc/run_qc.py": "623014eb6963677ab807b30c28701fac78c2de95"
  },
- "from": "397aa02efed6de723a58451efabc92ee740e672f",
+ "from": "b26d8b1d372d568bbc401f3e98281af116342cbc",
  "kept": []
 }
